@@ -1,0 +1,32 @@
+# 环境变量（含密钥）
+backend/.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+*.egg
+dist/
+build/
+
+# 数据目录（含简历、截图等隐私数据）
+data/
+backend/data/
+
+# 开发文档（内部设计/变更记录）
+docs/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# macOS
+.DS_Store
+
+# Node
+frontend/node_modules/
+
+# 日志
+*.log

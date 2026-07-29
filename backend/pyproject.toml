@@ -1,0 +1,40 @@
+[project]
+name = "hr-recruitment-agent"
+version = "0.1.0"
+requires-python = ">=3.10"
+dependencies = [
+    "langgraph>=0.2.0",
+    "langchain-core>=0.3.0",
+    "langchain-anthropic>=0.2.0",
+    "langchain-openai>=0.2.0",
+    "pyautogui>=0.9.54",
+    "Pillow>=10.0",
+    "pdfplumber>=0.10.0",
+    "python-docx>=1.0.0",
+    "pydantic>=2.0",
+    "fastapi>=0.110.0",
+    "uvicorn>=0.27.0",
+    "pyyaml>=6.0",
+    "pymysql>=1.1.0",
+    "aiomysql>=0.2.0",
+    "python-dotenv>=1.0.0",
+    "structlog>=24.0.0",
+    "websockets>=12.0",
+    "httpx>=0.27.0",
+    "pyperclip>=1.8.0",
+    "mss>=9.0.0",
+    "PyMuPDF>=1.23.0",
+    "json-repair>=0.28.0",
+    "markdown>=3.5.0",
+    "pywin32>=306; sys_platform == 'win32'",
+    "paddleocr>=2.7.0; sys_platform == 'win32'",
+    "paddlepaddle>=2.5.0; sys_platform == 'win32'",
+]
+
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["src*"]

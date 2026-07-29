@@ -1,0 +1,41 @@
+# hr-recruitment-agent 依赖
+# 用法：pip install -r requirements.txt
+# 然后设置 PYTHONPATH：export PYTHONPATH=$(pwd):$PYTHONPATH (Mac/Linux)
+#                     set PYTHONPATH=%cd%;%PYTHONPATH% (Windows)
+
+# === 核心依赖（全平台） ===
+langgraph>=0.2.0
+langchain-core>=0.3.0
+langchain-anthropic>=0.2.0
+langchain-openai>=0.2.0
+openai>=1.0.0
+pyautogui>=0.9.54
+Pillow>=10.0
+pdfplumber>=0.10.0
+python-docx>=1.0.0
+pydantic>=2.0
+fastapi>=0.110.0
+uvicorn>=0.27.0
+pyyaml>=6.0
+pymysql>=1.1.0
+aiomysql>=0.2.0
+python-dotenv>=1.0.0
+structlog>=24.0.0
+websockets>=12.0
+httpx>=0.27.0
+pyperclip>=1.8.0
+mss>=9.0.0
+PyMuPDF>=1.23.0
+json-repair>=0.28.0
+markdown>=3.5.0
+
+# === macOS 专属（Quartz 截图 + AppleScript 自动化） ===
+pyobjc-framework-Quartz>=10.0; sys_platform == 'darwin'
+
+# === Windows 专属 ===
+pywin32>=306; sys_platform == 'win32'
+
+# === OCR（全平台） ===
+# 注意：PaddleOCR 3.x 的 API 有破坏性变更，必须使用 2.x 版本
+paddleocr>=2.7.0,<3.0.0
+paddlepaddle>=2.5.0,<3.0.0

@@ -1,0 +1,128 @@
+agent:
+  polling_interval_seconds: 1800
+  working_hours:
+    end: '22:00'
+    start: 09:00
+    timezone: Asia/Shanghai
+browser:
+  boss_chat_url: https://www.zhipin.com/web/geek/chat
+  cdp_port: 9222
+  chrome_path: C:\Program Files\Google\Chrome\Application\chrome.exe
+  profile_dir: '%LOCALAPPDATA%\Google\Chrome\User Data'
+database:
+  database: hr_agent
+  host: localhost
+  password: ''
+  port: 3306
+  user: root
+dingtalk:
+  daily_summary_time: '18:00'
+  enabled: true
+  events:
+    agent_error: true
+    agent_lifecycle: true
+    daily_summary: true
+    interview_confirmed: true
+    risk_control: true
+    warning_boss_window_missing: true
+    warning_candidate_confirmed_manual: true
+    warning_interview_card_failed: true
+    warning_no_available_slot: true
+    warning_vip_insufficient: true
+  mentions:
+    agent_error:
+    - 'your-mobile-number'
+    candidate_confirmed_manual:
+    - 'your-mobile-number'
+    interview_card_failed:
+    - 'your-mobile-number'
+    interview_confirmed:
+    - 'your-mobile-number'
+    no_available_slot:
+    - 'your-mobile-number'
+interaction:
+  click_delay_range:
+  - 0.1
+  - 0.3
+  mouse_speed: normal
+  send_delay_range:
+  - 1.0
+  - 3.0
+  typing_speed_cpm: 200
+llm:
+  max_retries: 3
+  model: claude-sonnet-4-6
+  scan_llm_enabled: true
+  scan_llm_model: kimi-k2.6
+  temperature: 0.1
+  vision_model: claude-sonnet-4-6
+pacing:
+  batch_rest_max: 120
+  batch_rest_min: 60
+  batch_size: 5
+  candidate_delay_max: 15
+  candidate_delay_min: 5
+  chat_view_delay_max: 5
+  chat_view_delay_min: 2
+  schedule_max_reminders: 2
+  schedule_poll_interval_max: 45
+  schedule_poll_interval_min: 30
+  schedule_poll_rounds: 4
+  schedule_timeout_minutes: 999999
+  type_delay_max: 3
+  type_delay_min: 1
+persistence:
+  chats_dir: ./data/chats
+  reports_dir: ./data/reports
+  resumes_dir: ./data/resumes
+  screenshots_dir: ./data/screenshots
+platform: macos
+screen:
+  boss_app_name: BOSS直聘
+  button_positions:
+    all_button:
+      img_x: 300
+      img_y: 250
+    unread_button:
+      img_x: 392
+      img_y: 250
+  capture_format: png
+  close_popup:
+    img_x: 2250
+    img_y: 130
+  input_box:
+    img_x: 1736
+    img_y: 1324
+  interview_button:
+    img_x: 1930
+    img_y: 1204
+  interview_mode_offline_radio:
+    img_x: 924
+    img_y: 356
+  interview_mode_online_radio:
+    img_x: 1110
+    img_y: 358
+  messages_tab:
+    img_x: 120
+    img_y: 336
+  not_suitable_button:
+    img_x: 2362
+    img_y: 1202
+  recommend_position_filter:
+    img_x: 1932
+    img_y: 60
+  recommend_tab:
+    img_x: 120
+    img_y: 516
+  refresh_menu_offset:
+    dx: 60
+    dy: 168
+  refresh_region:
+    x_max: 2448
+    x_min: 1028
+    y_max: 1152
+    y_min: 372
+  retina_scale: 2
+server:
+  host: 0.0.0.0
+  port: 8000
